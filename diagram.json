@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": -9, "left": 18.6, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 226.8,
+      "left": -44.2,
+      "attrs": { "color": "white" }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": 127.2,
+      "left": -94.2,
+      "attrs": { "volume": "0.1" }
+    },
+    { "type": "wokwi-gas-sensor", "id": "gas1", "top": 223.5, "left": 227.8, "attrs": {} },
+    { "type": "wokwi-ds18b20", "id": "temp1", "top": -154.73, "left": 138.48, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": 226.8,
+      "left": -188.2,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led3",
+      "top": 226.8,
+      "left": -111.4,
+      "attrs": { "color": "blue" }
+    }
+  ],
+  "connections": [
+    [ "led1:C", "uno:GND.2", "green", [ "v9.6", "h221.2", "v-9.6" ] ],
+    [ "bz1:1", "uno:GND.2", "green", [ "v9.6", "h259.2" ] ],
+    [ "gas1:AOUT", "uno:A0", "green", [ "h9.6", "v-28.8", "h-144" ] ],
+    [ "gas1:GND", "uno:GND.2", "black", [ "h19.2", "v-39.2", "h-192" ] ],
+    [ "gas1:VCC", "uno:5V", "red", [ "h28.8", "v-0.9", "h0", "v-67.2", "h-211.2" ] ],
+    [ "temp1:GND", "uno:GND.1", "black", [ "v0" ] ],
+    [ "temp1:DQ", "uno:2", "green", [ "v57.6", "h96" ] ],
+    [ "temp1:VCC", "uno:5V", "red", [ "v38.4", "h268.8", "v384", "h-249.6" ] ],
+    [ "led3:C", "uno:GND.3", "green", [ "v48", "h288.4", "v-9.6" ] ],
+    [ "led2:C", "uno:GND.3", "green", [ "v57.6", "h374.8" ] ],
+    [ "bz1:2", "uno:8", "green", [ "v0", "h47.6", "v-249.6", "h9.6" ] ],
+    [ "led1:A", "uno:7", "green", [ "v86.4", "h499.2", "v-441.6", "h-278.4" ] ],
+    [ "led3:A", "uno:6", "green", [ "v76.8", "h537.6", "v-422.4", "h-230.4" ] ],
+    [ "led2:A", "uno:5", "green", [ "v96", "h624", "v-460.8", "h-38.4" ] ]
+  ],
+  "dependencies": {}
+}
